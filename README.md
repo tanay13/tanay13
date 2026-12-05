@@ -1,9 +1,8 @@
 <h1 align="center">Hi there, I'm Tanay Raj! 👋</h1>
 
 <p align="center">
-  I'm a <b>computer scientist</b> at heart and a <b>developer</b> by practice.<br>
   I thrive on <b>systems</b>, <b>math</b>, and <b>abstractions</b> more than frameworks.<br>
-  Currently exploring <b>distributed systems</b>, <b>databases</b>, and everything in between.
+  Currently exploring <b>distributed systems</b>, <b>Machine Learning</b>, and everything in between.
 </p>
 
 <p align="center">
